@@ -1,0 +1,8 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Repository
+metadata:
+  name: {{ .Values.applications[0].name }}-repo
+  namespace: argocd
+spec:
+  repo: {{ .Values.applications[0].repoURL }}
+  type: git

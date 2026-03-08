@@ -1,0 +1,7 @@
+argo-cd:
+  server:
+    service:
+      type: LoadBalancer
+  configs:
+    secret:
+      argocdServerAdminPassword: "$2a$10$5vm8c/.u0QgM9GjKzGj0UeO9JmZ4.5tH5tH5tH5tH5tH5tH5tH5t" # bcrypt hash of 'admin'

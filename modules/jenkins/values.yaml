@@ -1,0 +1,13 @@
+controller:
+  adminPassword: "admin"
+  installPlugins:
+    - kubernetes
+    - workflow-aggregator
+    - git
+    - configuration-as-code
+  additionalPlugins:
+    - docker-workflow
+agent:
+  enabled: true
+  kubernetesConnect:
+    kubernetesName: "kubernetes"

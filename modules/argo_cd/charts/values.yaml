@@ -1,0 +1,6 @@
+applications:
+  - name: django-app
+    repoURL: https://github.com/your-repo/django-app
+    path: charts/django-app
+    targetRevision: HEAD
+    namespace: default

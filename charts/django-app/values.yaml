@@ -1,0 +1,7 @@
+image:
+  repository: your-ecr-repo
+  tag: latest
+replicaCount: 2
+env:
+  - name: DATABASE_URL
+    value: mysql://user:pass@rds-endpoint/db
